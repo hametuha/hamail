@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "95547ec74540038eec221f8d929125e0",
+    "content-hash": "aa07538b03bd74ff5896a997fd06127d",
     "packages": [
         {
             "name": "sendgrid/php-http-client",
@@ -2988,15 +2988,15 @@
         },
         {
             "name": "wpackagist-plugin/jetpack",
-            "version": "13.9.2",
+            "version": "16.5",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/jetpack/",
-                "reference": "tags/13.9.2"
+                "reference": "tags/16.5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/jetpack.13.9.2.zip"
+                "url": "https://downloads.wordpress.org/plugin/jetpack.16.5.zip"
             },
             "require": {
                 "composer/installers": "^1.0 || ^2.0"
