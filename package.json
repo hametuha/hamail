@@ -43,7 +43,7 @@
 	"devDependencies": {
 		"@babel/runtime": "^7.28.4",
 		"@kunoichi/grab-deps": "^3.3.0",
-		"@wordpress/env": "^12.3.0",
+		"@wordpress/env": "^12.4.1",
 		"@wordpress/scripts": "^37.3.0",
 		"cssnano": "^7.0.1",
 		"globals": "^17.15.0",
